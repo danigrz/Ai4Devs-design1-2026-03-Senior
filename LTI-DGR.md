@@ -1,8 +1,5 @@
 # LTI — Diseño inicial del ATS del futuro
 
-> **Nota:** Cambia `TU` por tus iniciales antes de subirlo al repositorio. Ejemplo: `LTI-AP.md` dentro de la carpeta `lti/LTI-AP/`.
-
----
 
 ## 1. Descripción breve del software
 
